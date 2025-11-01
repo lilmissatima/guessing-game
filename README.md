@@ -1,6 +1,5 @@
-README.md:
-	echo "# Guessing Game" > README.md
-	echo "" >> README.md
-	echo "Date et heure de génération : $$(date)" >> README.md
-	echo "" >> README.md
-	echo "Nombre de lignes dans guessinggame.sh : $$(wc -l < guessinggame.sh)" >> README.md
+# Guessing Game
+
+Ce projet est un jeu Bash où l'utilisateur doit deviner le nombre de fichiers dans le répertoire actuel.
+
+Il utilise un script `guessinggame.sh`.
